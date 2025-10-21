@@ -1,0 +1,68 @@
+.sub7_1 {
+    width: 510px;
+    height: 694px;
+}
+
+.sub7_1 .inner {
+    margin: auto;
+    width: 510px;
+    height: 694px;
+    background: #112d5c;
+    box-sizing: border-box;
+    padding: 20px 30px 20px 30px;
+}
+
+.sub7_1 .h3 {
+    width: 450px;
+    height: 50px;
+    background: #112d5c;
+    color: #ffffff;
+    border-radius: 5px;
+    text-align: center;
+    line-height: 50px;
+    font-size: 26px;
+}
+.sub7_1 .allStation .srtStation,
+.sub7_1 .allStation .ktxStation {
+    width: 450px;
+    background: #ffffff;
+    border-radius: 5px;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+.sub7_1 .allStation .srtStation {
+    margin-top: 15px;
+    margin-bottom: 2px;
+}
+.sub7_1 .allStation .srtStation li ul {
+    display: flex;
+}
+
+.sub7_1 .allStation .ktxStation li ul {
+    display: flex;
+    flex-wrap: wrap;
+}
+.sub7_1 .allStation li ul li {
+    padding: 5px 10px;
+    margin: 5px;
+    border: 1px solid #e0e0e0;
+    border-radius: 3px;
+    cursor: pointer;
+}
+.sub7_1 .allStation li ul li.on {
+    background: #c8b158;
+    color: #ffffff;
+}
+.sub7_1 .selected {
+    margin-top: 15px;
+    width: 450px;
+    height: 50px;
+    background: #0a1e40;
+    color: #ffffff;
+    border-radius: 5px;
+    text-align: center;
+    line-height: 50px;
+    font-size: 26px;
+    cursor: pointer;
+}

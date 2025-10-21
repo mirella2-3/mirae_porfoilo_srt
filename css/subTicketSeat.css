@@ -1,0 +1,81 @@
+.sub7_2 {
+    width: 790px;
+    height: 290px;
+}
+.sub7_2 .inner {
+    width: 790px;
+    height: 290px;
+    border: 1px solid #000;
+    box-sizing: border-box;
+    background: #112d5c;
+}
+
+.sub7_2 .inner .div {
+    background: #ffffff;
+    border-radius: 10px;
+    margin: 20px 30px;
+    padding: 20px;
+}
+.sub7_2 .inner .train {
+    display: flex;
+}
+.sub7_2 .inner .train li {
+    padding: 5px;
+    background: #e0e0e0;
+    margin: 3px;
+    padding: 5px;
+    width: 40px;
+    text-align: center;
+    line-height: 1;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.sub7_2 .inner .train li.on {
+    background: #c8b158;
+    color: #ffffff;
+}
+.sub7_2 .inner .train li:first-child {
+    width: 15px;
+    border-radius: 30px 0 0 30px;
+}
+.sub7_2 .inner .train li:last-child {
+    width: 15px;
+    border-radius: 0 30px 30px 0;
+}
+.sub7_2 .inner .right {
+    display: flex;
+    justify-content: space-between;
+}
+.sub7_2 .inner .right li {
+    position: relative;
+}
+.sub7_2 .inner .right div img {
+    cursor: pointer;
+}
+.sub7_2 .inner .right li ul {
+    width: 150px;
+    display: flex;
+    padding-top: 10px;
+}
+.sub7_2 .inner .right li ul strong {
+    font-weight: 700;
+}
+/* .inner .right li ul li ul {
+    display: flex;
+    justify-content: space-between;
+} */
+.sub7_2 .inner .right li ul .order {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 150px;
+    height: 50px;
+    text-align: center;
+    line-height: 50px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #ffffff;
+    background: #0a1e40;
+    border-radius: 5px;
+    cursor: pointer;
+}

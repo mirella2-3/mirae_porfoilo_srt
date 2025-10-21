@@ -1,0 +1,1797 @@
+#subTitle {
+    width: 100%;
+    height: 250px;
+    background: #112d5c;
+    margin-bottom: 100px;
+}
+#subTitle h2 {
+    font-size: 50px;
+    font-weight: 600;
+    text-align: center;
+    color: #fff;
+    line-height: 250px;
+}
+.inner {
+    width: 1440px;
+    margin: auto;
+}
+.inner h3 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* --------------------서브공통 ---------------------------- */
+
+.sub4 {
+    margin-bottom: 100px;
+}
+.sub4 .dwbt {
+    display: flex;
+    /* gap: 300px; */
+}
+
+.sub4 .topText {
+    text-align: center;
+}
+.sub4 .topText p:first-child {
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+.sub4 .topText p:last-child {
+    font-size: 32px;
+    font-weight: 600;
+}
+.sub4 .topText p:last-child::before {
+    content: '';
+    display: block;
+    width: 200px;
+    height: 2px;
+    background: #112d5c;
+    margin: 30px auto;
+}
+
+.sub4 .csBigBox {
+    margin-top: 100px;
+}
+
+.sub4 .tab {
+    display: flex;
+    margin-bottom: 100px;
+}
+.sub4 .tab li {
+    width: 50%;
+    text-align: center;
+}
+.sub4 .tab li a {
+    font-size: 24px;
+    padding: 12px 0;
+    box-sizing: border-box;
+    display: block;
+    border: 1px solid #ddd;
+}
+.sub4 .tab li a:hover {
+    background: #fbfbfb;
+}
+.sub4 .tab li a.on {
+    background: #112d5c;
+    color: #fff;
+    border: none;
+    padding: 13px 0 13px;
+}
+
+.sub4 .csBigBox .conBox {
+}
+.sub4 .csBigBox .conBox .content {
+    display: none;
+}
+.sub4 .csBigBox .conBox .content.on {
+    display: block;
+}
+
+.sub4 .csBox {
+}
+.sub4 .btt100 {
+    margin-bottom: 100px;
+}
+.sub4 .btt100 h3 {
+}
+.sub4 .csBox .csCon1 {
+}
+.sub4 .csBox .csCon1 p {
+}
+
+.sub4 .csBox .csCon2 {
+}
+.sub4 .csBox .csCon2 ul {
+    display: flex;
+    justify-content: space-between;
+}
+.sub4 .csBox .csCon2 ul li {
+    padding: 30px 60px;
+    box-sizing: border-box;
+    width: 700px;
+}
+.sub4 .csBox .csCon2 .infoLeft {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    background: url(../images/cs_bg_00.png) no-repeat #c5d0e3;
+    background-position: right 60px center;
+}
+.sub4 .csBox .csCon2 .infoRight {
+    background: url(../images/cs_bg_01.png) no-repeat #f4f4f4;
+    background-position: right 60px center;
+}
+.sub4 .csBox .csCon2 .infoRight p:nth-of-type(1) {
+    margin-bottom: 20px;
+}
+.sub4 .csBox .csCon2 ul li strong {
+    font-size: 20px;
+    font-weight: 600;
+}
+.sub4 .csBox .csCon2 ul li p {
+}
+.sub4 .csBox .csCon2 ul li p.csTel {
+    font-size: 32px;
+    font-weight: 800;
+}
+
+.sub4 .csBox .csCon3 {
+}
+.sub4 .csBox .csCon3 table {
+    border-top: 4px solid #112d5c;
+}
+.sub4 .csBox .csCon3 table tr:first-child td {
+    border-top: none;
+}
+.sub4 .csBox .csCon3 table td {
+    border: 1px solid #ddd;
+    vertical-align: middle;
+    text-align: center;
+    padding: 25px 0;
+}
+.sub4 .csBox .csCon3 table tr td:nth-of-type(2) {
+    text-align: left;
+    padding-left: 50px;
+}
+.sub4 .csBox .csCon3 table td span {
+    background: #112d5c;
+    width: 70px;
+    height: 70px;
+    display: block;
+    border-radius: 50%;
+    color: #fff;
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 70px;
+    margin: 0 auto;
+}
+.sub4 .csBox .csCon3 table .w1 {
+    width: 190px;
+}
+.sub4 .csBox .csCon3 table .w2 {
+    width: 710px;
+}
+.sub4 .csBox .csCon3 table .w3 {
+}
+
+.sub4 .csBox .csCon4 {
+}
+
+.sub4 .csBox .csCon5 {
+    text-align: center;
+    background: #f4f4f4;
+    padding: 50px 0;
+}
+.sub4 .csBox .csCon5 .csLink {
+}
+.sub4 .csBox .csCon5 .csLink p {
+    margin-bottom: 30px;
+}
+.sub4 .csBox .csCon5 .csLink ul {
+    display: flex;
+    justify-content: center;
+}
+.sub4 .csBox .csCon5 .csLink ul li {
+}
+.sub4 .csBox .csCon5 .csLink ul li a {
+    background: #112d5c;
+    border-radius: 5px;
+    margin-left: 30px;
+    border: none;
+    padding: 12px 50px;
+    box-sizing: border-box;
+    color: #fff;
+    font-weight: 200;
+    display: block;
+}
+.sub4 .csBox .csCon5 .csLink ul li a:hover {
+    opacity: 0.9;
+    transition: all 0.2s;
+}
+.sub4 .csBox .csCon5 .csLink ul li:first-child a {
+    margin-left: 0;
+}
+
+.sub4 .csBox .csCon6 {
+}
+.sub4 .csBox .csCon6 table {
+    border-top: 4px solid #112d5c;
+}
+.sub4 .csBox .csCon6 table .w1 {
+}
+.sub4 .csBox .csCon6 table .w2 {
+}
+.sub4 .csBox .csCon6 table th {
+    border: 1px solid #ddd;
+    border-bottom: none;
+    padding: 10px 0;
+    background: #e0e0e0;
+}
+.sub4 .csBox .csCon6 table td {
+    border: 1px solid #ddd;
+    text-align: center;
+    padding: 10px 0;
+}
+
+.sub4 .telBox {
+}
+.sub4 .telBox table {
+    border-top: 4px solid #112d5c;
+}
+.sub4 .telBox table:first-of-type {
+    margin-bottom: 20px;
+}
+.sub4 .telBox table .w1 {
+    width: 20%;
+}
+.sub4 .telBox table .w2 {
+    width: 40%;
+}
+.sub4 .telBox table .w3 {
+    width: 40%;
+}
+.sub4 .telBox table th {
+    border: 1px solid #ddd;
+    border-bottom: none;
+    padding: 10px 0;
+    background: #e0e0e0;
+}
+.sub4 .telBox table td {
+    border: 1px solid #ddd;
+    padding: 10px 0;
+    text-align: center;
+    vertical-align: middle;
+}
+
+/* ---------------sub4 고객센터------------------- */
+
+.sub5 {
+    margin-bottom: 100px;
+}
+.sub5 .con1 {
+    position: relative;
+    width: 1440px;
+    margin: 0 auto 100px;
+}
+.sub5 .con1 .loca_btn {
+    position: absolute;
+    top: 5px;
+    right: 0;
+}
+.sub5 .con1 .loca_btn a {
+    background: #112d5c;
+    border-radius: 5px;
+    margin-left: 8px;
+    border: none;
+    padding: 12px 50px;
+    color: #fff;
+    font-weight: 200;
+}
+.sub5 .con1 .loca_btn a:hover {
+    opacity: 0.9;
+    transition: all 0.2s;
+}
+.sub5 .con1 .realMap {
+    margin: 25px 0 35px;
+}
+.sub5 .con1 .comInfo {
+    font-size: 20px;
+}
+.sub5 .con1 .comInfo ul {
+    display: flex;
+    justify-content: space-between;
+}
+.sub5 .con1 .comInfo ul li {
+}
+.sub5 .con1 .comInfo ul li i {
+    margin-right: 5px;
+}
+
+.sub5 .con2 {
+    margin-bottom: 100px;
+}
+.sub5 .con2 dl {
+    margin-top: 15px;
+}
+.sub5 .con2 dl dt {
+    color: #fff;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 30px 0 30px 90px;
+    box-sizing: border-box;
+}
+.sub5 .con2 dl dt:nth-of-type(1) {
+    background: #0a1e40 url('../images/loca_icon_00.png') no-repeat 30px 50%;
+}
+.sub5 .con2 dl dt:nth-of-type(2) {
+    background: #0a1e40 url('../images/loca_icon_01.png') no-repeat 30px 50%;
+}
+.sub5 .con2 dl dt:nth-of-type(3) {
+    background: #0a1e40 url('../images/loca_icon_02.png') no-repeat 30px 50%;
+}
+.sub5 .con2 dl dd {
+    padding: 30px;
+    border-left: 1px solid #ddd;
+    border-right: 1px solid #ddd;
+}
+.sub5 .con2 dl dd:nth-of-type(1) {
+    padding: 0;
+}
+.sub5 .con2 dl dd:nth-of-type(1) .busInfo {
+    padding: 30px;
+    border-right: 1px solid #ddd;
+    width: 33.3333%;
+}
+.sub5 .con2 dl dd:nth-of-type(1) .busInfo:last-of-type {
+    border-right: none;
+}
+.sub5 .con2 dl dd:nth-of-type(2) {
+}
+.sub5 .con2 dl dd:nth-of-type(3) {
+    border-bottom: 1px solid #ddd;
+}
+.sub5 .con2 dl dd > ul {
+    display: flex;
+    justify-content: space-between;
+}
+.sub5 .con2 dl dd ul li {
+}
+.sub5 .con2 dl dd ul li strong {
+    font-size: 20px;
+    font-weight: 600;
+}
+.sub5 .con2 dl dd.noflex ul {
+    display: block;
+}
+.sub5 .con2 dl dd.noflex ul li {
+    width: 100%;
+}
+
+.sub5 .con3 {
+}
+.sub5 .con3 .sr {
+    margin-top: 15px;
+}
+.sub5 .con3 .sr ul {
+    display: flex;
+    justify-content: space-between;
+}
+.sub5 .con3 .sr ul li {
+    width: 450px;
+    border: 1px solid #ddd;
+    border-top: 4px solid #112d5c;
+    padding: 60px 40px;
+    box-sizing: border-box;
+}
+.sub5 .con3 .sr ul li:hover {
+    border: none;
+    color: #fff;
+    background: #112d5c;
+    border: 1px solid #112d5c;
+    border-top: 4px solid #112d5c;
+    transition: all 0.2s;
+}
+
+.sub5 .con3 .sr ul li .imgWrap {
+    overflow: hidden;
+    width: 370px;
+    height: 220px;
+    margin-bottom: 35px;
+}
+.sub5 .con3 .sr ul li .imgWrap img {
+    width: 370px;
+    height: 220px;
+    display: block;
+    transition: all 0.2s;
+}
+.sub5 .con3 .sr ul li:hover .imgWrap img {
+    transform: scale(1.1);
+}
+.sub5 .con3 .sr ul li strong {
+    font-size: 20px;
+    font-weight: 600;
+}
+.sub5 .con3 .sr ul li p {
+    margin-bottom: 40px;
+}
+.sub5 .con3 .sr ul li a {
+    background: #112d5c;
+    border-radius: 5px;
+    border: 1px solid transparent;
+    padding: 12px 50px;
+    box-sizing: border-box;
+    color: #fff;
+    font-weight: 200;
+    cursor: pointer;
+}
+.sub5 .con3 .sr ul li:hover a {
+    border: 1px solid #fff;
+}
+.sub5 .con3 .sr ul li a:hover {
+    opacity: 0.7;
+    transition: all 0.2s;
+}
+.sub5 .con3 .sr ul li a:nth-of-type(1) {
+    margin-right: 10px;
+}
+.sub5 .con3 .sr a.mapPop {
+}
+
+.root_daum_roughmap .cont {
+    display: none !important;
+}
+
+/* ---------------------sub5 오시는길 ----------------------- */
+
+.sub6 {
+    margin-bottom: 100px;
+}
+.sub6 .inner .map_wrap {
+}
+.sub6 .inner .map_wrap ul {
+}
+.sub6 .inner .map_wrap ul li {
+}
+.sub6 .inner .map_wrap ul li .map_title {
+    font-size: 24px;
+    font-weight: 500;
+    cursor: pointer;
+    border-bottom: 1px solid #ddd;
+    padding: 30px 0;
+    box-sizing: border-box;
+    position: relative;
+}
+.sub6 .inner .map_wrap ul li .map_title:hover {
+    color: #0a1e40;
+}
+.sub6 .inner .map_wrap ul li .map_title.on {
+    border-bottom: 1px solid #112d5c;
+    color: #112d5c;
+}
+.sub6 .inner .map_wrap ul li .map_title i {
+    position: absolute;
+    right: 0;
+    top: 40%;
+}
+.sub6 .inner .map_wrap ul li .map_list {
+    line-height: 100px;
+    box-sizing: border-box;
+    height: 0;
+    transition: 0.3s linear;
+    overflow: hidden;
+}
+.sub6 .inner .map_wrap ul li .map_list.on {
+    height: 100px;
+}
+.sub6 .inner .map_wrap ul li .map_list ul {
+    display: flex;
+    justify-content: flex-start;
+}
+.sub6 .inner .map_wrap ul li .map_list ul li {
+    cursor: pointer;
+    width: 200px;
+}
+.sub6 .inner .map_wrap ul li .map_list ul li a {
+    display: inline-block;
+    position: relative;
+    padding: 2px 6px;
+}
+.sub6 .inner .map_wrap ul li .map_list ul li a::after {
+    content: '';
+    display: block;
+    width: 100%;
+    height: 1px;
+    background: #0a1e40;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    transition: 0.3s;
+    transform: scaleX(0);
+}
+.sub6 .inner .map_wrap ul li .map_list ul li a:hover::after {
+    transform: scaleX(1);
+}
+
+/* -------------sub6 사이트맵 ------------------ */
+#subTitle.subT {
+    width: 100%;
+    height: 250px;
+    background: #112d5c;
+    margin-bottom: 0px;
+}
+.sub7 .inner {
+    width: 1200px;
+    margin: auto;
+    position: relative;
+    padding: 0 140px;
+    /* overflow: hidden; */
+}
+
+.sub7 #content {
+    position: relative;
+}
+.sub7 #content .searchBg {
+    position: absolute;
+    height: 280px;
+    background: #112d5c;
+    width: 100%;
+    left: 0;
+    top: 0;
+}
+.sub7 #content .searchBg .on {
+    background: #0a1e40;
+    height: 70px;
+    position: absolute;
+    top: 210px;
+    width: 100%;
+}
+
+.sub7 #content .set {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding-top: 17px;
+    margin-bottom: 17px;
+}
+.sub7 #content .set li {
+    width: 435px;
+    border-radius: 5px;
+    height: 50px;
+    font-size: 16px;
+    line-height: 50px;
+    padding-left: 15px;
+    box-sizing: border-box;
+    background: #ffffff;
+    margin-bottom: 13px;
+}
+.sub7 #content .set .timePpl,
+.sub7 #content .set li .ppl,
+.sub7 #content .set li .time,
+.sub7 #content .set .search {
+    margin-bottom: 0;
+}
+.sub7 #content .set li ul {
+    display: flex;
+    justify-content: space-between;
+}
+.sub7 #content .set li ul li {
+    padding: 0;
+}
+.sub7 #content .set li strong {
+    margin-left: 30px;
+    font-size: 14px;
+    color: #aaa;
+    cursor: pointer;
+}
+.sub7 #content .set .search {
+    background: #244662;
+    text-align: center;
+    font-size: 22px;
+    font-weight: 500;
+    color: #ffffff;
+    cursor: pointer;
+}
+.sub7 #content .set .oneorre {
+    text-align: center;
+    padding: 0;
+}
+
+.sub7 #content .set .oneorre .oneway {
+    border-radius: 3px 0 0 3px;
+    cursor: pointer;
+}
+.sub7 #content .set .oneorre .return {
+    border-radius: 0 3px 3px 0;
+    cursor: pointer;
+}
+.sub7 #content .set .oneorre .return.on,
+.sub7 #content .set .oneorre .oneway.on {
+    background: #244662;
+    color: #ffffff;
+}
+.sub7 #content .set .ppl strong {
+    margin-left: 40px;
+}
+
+.sub7 #content .set .search,
+.sub7 #content .set .departDate,
+.sub7 #content .set .arriveDate {
+    margin-left: 16px;
+    box-sizing: border-box;
+}
+.sub7 #content .btns {
+    position: relative;
+}
+.sub7 #content .btns .text {
+    color: #ffffff;
+    text-align: center;
+    font-size: 24px;
+    line-height: 70px;
+    font-weight: 300;
+}
+.sub7 #content .btns .prev {
+    position: absolute;
+    display: block;
+    left: 430px;
+    top: 10px;
+    width: 50px;
+    height: 50px;
+    border-radius: 40px;
+    border: none;
+    cursor: pointer;
+    background: transparent;
+    color: #fff;
+}
+.sub7 #content .btns .next {
+    position: absolute;
+    display: block;
+    right: 430px;
+    top: 10px;
+    width: 50px;
+    height: 50px;
+    border-radius: 40px;
+    border: none;
+    cursor: pointer;
+    background: transparent;
+    color: #fff;
+}
+
+/* 날짜까지함 */
+.sub7 #trainTxt {
+    font-size: 20px;
+    text-align: center;
+    padding: 150px 200px 200px 200px;
+}
+.sub7 #trainTxt.on {
+    display: none;
+}
+.sub7 #trainLis {
+    display: none;
+}
+
+.sub7 #trainLis .ticketWrap {
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.sub7 #trainLis .ticketWrap .leftTicket .ticketList {
+    width: 793px;
+    height: 100px;
+    margin-bottom: 15px;
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    display: flex;
+    padding-left: 25px;
+    box-sizing: border-box;
+    justify-content: space-between;
+    line-height: 100px;
+    border-radius: 5px;
+    position: relative;
+}
+
+.sub7
+    #trainLis
+    .ticketWrap
+    .leftTicket
+    ul.off
+    .ticketList:nth-last-of-type(-n + 7):not(:last-of-type) {
+    display: none;
+}
+.sub7 #trainLis .ticketWrap .leftTicket ul.on {
+    display: block;
+}
+
+.sub7 #trainLis .ticketWrap .leftTicket .ticketList strong {
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.sub7 #trainLis .ticketWrap .leftTicket .ticketList ul {
+    display: flex;
+    /* padding-left: 50px; */
+    position: absolute;
+    right: 230px;
+}
+.sub7 #trainLis .ticketWrap .leftTicket .ticketList ul li {
+    padding-left: 10px;
+    color: #acacac;
+    font-size: 14px;
+}
+.sub7 #trainLis .ticketWrap .leftTicket .ticketList .last {
+    background: #921f1f;
+    color: #ffffff;
+    font-size: 13px;
+    height: 13px;
+    border-radius: 4px;
+    padding: 3px;
+    margin: 5px;
+}
+
+.sub7 #trainLis .ticketWrap .leftTicket .ticketList .seatSelect {
+    display: flex;
+    cursor: pointer;
+}
+.sub7 #trainLis .ticketWrap .leftTicket .ticketList .sSeat,
+.sub7 #trainLis .ticketWrap .leftTicket .ticketList .nSeat {
+    line-height: 100px;
+    text-align: center;
+    width: 108px;
+    color: #ffffff;
+    font-weight: 300;
+}
+.sub7 #trainLis .ticketWrap .leftTicket .ticketList .sSeat {
+    background: #07253d;
+}
+.sub7 #trainLis .ticketWrap .leftTicket .ticketList .nSeat {
+    background: #244662;
+    border-radius: 0 3px 3px 0;
+}
+
+.sub7 #trainLis .ticketWrap .leftTicket .more {
+    width: 793px;
+    height: 67px;
+    background: #07253d;
+    text-align: center;
+    color: #ffffff;
+    line-height: 67px;
+    font-size: 22px;
+    border-radius: 5px;
+    margin-bottom: 200px;
+    cursor: pointer;
+}
+/* 티켓 */
+
+/* left ticket */
+.sub7 #trainLis .ticketWrap .rightTicket {
+    width: 366px;
+    border-radius: 5px;
+}
+.sub7 #trainLis .ticketWrap .rightTicket ul .cart ul div strong {
+    padding-left: 10px;
+    font-weight: 500;
+}
+.sub7 #trainLis .ticketWrap .rightTicket ul .cart ul .cartList {
+    background: #244662;
+    color: #ffffff;
+    height: auto;
+    font-size: 18x;
+    box-sizing: border-box;
+
+    line-height: 45px;
+    font-weight: 200;
+    border-radius: 5px 5px 0 0;
+}
+
+.sub7 #trainLis .ticketWrap .rightTicket ul .cart ul .cartList span {
+    padding-left: 15px;
+}
+.sub7 #trainLis .ticketWrap .rightTicket ul .cart ul .lis {
+    height: 100px;
+    box-sizing: border-box;
+    padding: 15px;
+    border-bottom: 1px dashed #e0e0e0;
+    position: relative;
+    background: #ffffff;
+}
+.sub7 #trainLis .cartList li div {
+    color: black;
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.6;
+}
+.sub7 #trainLis .cartList li p {
+    padding: 10px;
+    color: black;
+    font-weight: 800;
+    box-sizing: border-box;
+    line-height: 100px;
+    position: absolute;
+    right: 25px;
+    top: -10px;
+    cursor: pointer;
+}
+.sub7 #trainLis .ticketWrap .rightTicket ul .cart ul .total {
+    font-size: 16px;
+    text-align: right;
+    padding: 10px 0;
+    background: #ffffff;
+}
+.sub7 #trainLis .ticketWrap .rightTicket ul .cart ul .total strong {
+    font-size: 24px;
+    width: 600px;
+    margin-left: 10px;
+}
+.sub7 #trainLis .ticketWrap .rightTicket ul .cart ul .pay {
+    background: #244662;
+    color: #ffffff;
+    height: 60px;
+    line-height: 60px;
+    font-size: 22px;
+    text-align: center;
+    border-radius: 0 0 5px 5px;
+    cursor: pointer;
+}
+
+/* right ticket */
+
+/* ---------------sub7 티켓 -------------------- */
+
+#subTitle.subtrp {
+    width: 100%;
+    height: 340px;
+    background-image: url(../images/subTrip2.png);
+    /* margin-bottom: 100px; */
+}
+#subTitle.subtrp h2 {
+    font-size: 50px;
+    font-weight: 600;
+    text-align: center;
+    line-height: 320px;
+}
+
+.sub8 .secList .list li,
+.sub8 .best li,
+.sub8 .site li,
+.sub8 .listMenu li {
+    cursor: pointer;
+}
+.sub8 .p01,
+.sub8 .p02,
+.sub8 .listMenu {
+    padding-top: 200px;
+    margin-bottom: 100px;
+    text-align: center;
+}
+
+.sub8 .p01:first-child {
+    padding-top: 100px;
+}
+
+.sub8 .best {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.sub8 .best li {
+    width: 300px;
+    height: 400px;
+    margin-right: 10px;
+    border: 1px solid #dddddd;
+    position: relative;
+}
+
+.sub8 .best li a .photo {
+    height: 270px;
+    overflow: hidden;
+}
+.sub8 .best li:hover a .photo img {
+    transform: scale(1.05);
+    transition: 1.5s;
+}
+.sub8 .best li:hover {
+    background: #dddddd;
+}
+
+.sub8 .best li a .txt {
+    box-sizing: border-box;
+    padding: 15px;
+    font-size: 18px;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: block;
+}
+.sub8 .best li a .txt p {
+    font-size: 14px;
+    font-weight: 400;
+}
+.sub8 .best li a .txt strong {
+    font-size: 26px;
+
+    position: absolute;
+    right: 15px;
+    bottom: 15px;
+    color: #9370db;
+}
+
+/* 베스트 여행지 */
+
+.sub8 .site {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.sub8 .site li {
+    width: 250px;
+    margin-right: 10px;
+    height: 250px;
+    border-radius: 280px;
+}
+.sub8 .site li:last-child {
+    margin-right: 0;
+}
+.sub8 .site li a {
+    position: relative;
+    text-align: center;
+}
+.sub8 .site li a p {
+    padding-top: 10px;
+    font-size: 20px;
+    font-weight: 600;
+}
+.sub8 .site li:hover a::after {
+    content: '';
+    display: inline-block;
+    background-image: url(../images/Component2.png);
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 230px;
+    height: 230px;
+    border-radius: 280px;
+}
+.sub8 .site li a span {
+    position: absolute;
+    left: 0;
+    top: 0;
+    display: block;
+    height: 250px;
+    width: 250px;
+    border-radius: 280px;
+    background: #000;
+    opacity: 0;
+    transition: 0.5s;
+}
+.sub8 .site li:hover a span {
+    opacity: 0.6;
+}
+
+/* 지역별 여행지 */
+
+.sub8 .listMenu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 250px;
+    margin-bottom: 100px;
+}
+.sub8 .listMenu li {
+    width: 150px;
+    height: 50px;
+    margin-right: 10px;
+    border-radius: 40px;
+    background: #ffffff;
+    border: 1px solid #dddddd;
+    line-height: 50px;
+    /* background-image: url(../images/line.png); */
+}
+.sub8 .listMenu li.on {
+    background: #c8b158;
+    color: #ffffff;
+    font-size: 17px;
+}
+
+/* 옵션 메뉴바 */
+.sub8 .secList {
+    display: none;
+}
+.sub8 .secList.on {
+    display: block;
+}
+
+.sub8 .secList .list {
+    display: flex;
+    flex-wrap: wrap;
+    /* margin-bottom: 10px; */
+    padding-bottom: 200px;
+}
+.sub8 .secList .list li {
+    width: 330px;
+    height: 410px;
+    margin-bottom: 37px;
+    margin-right: 37px;
+    border: 1px solid #dddddd;
+    position: relative;
+}
+.sub8 .secList .list li:nth-child(4n) {
+    margin-right: 0;
+}
+
+.sub8 .secList .list li a {
+}
+.sub8 .secList .list li a .photo {
+    height: 300px;
+    overflow: hidden;
+}
+
+.sub8 .secList .list li:hover a .photo img {
+    transform: scale(1.1);
+    transition: 3s;
+}
+.sub8 .secList .list li:hover {
+    background: #dddddd;
+}
+.sub8 .secList .list li a .txt {
+    font-size: 20px;
+    font-weight: 500;
+    padding: 15px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: block;
+}
+.sub8 .secList .list li a .txt p {
+    font-size: 14px;
+    font-weight: 400;
+}
+.sub8 .secList .list li a .txt .p2 {
+    background: #c8b158;
+    width: 60px;
+    color: #ffffff;
+    padding: 2px 5px;
+    box-sizing: border-box;
+    border-radius: 2px;
+}
+.sub8 .secList .list li a .txt strong {
+    font-size: 24px;
+    font-weight: 800;
+    position: absolute;
+    right: 15px;
+    bottom: 10px;
+    color: #9370db;
+}
+
+/* 옵션별 상품 8개 */
+
+/* 페이지별 */
+
+/* .more {
+    width: 1440px;
+    height: 60px;
+    background: #ffffff;
+    border: 1px solid #dddddd;
+    text-align: center;
+    line-height: 60px;
+    margin-bottom: 200px;
+} */
+
+/* 더보기*/
+
+.sub8 .bg {
+    background-image: url(../images/Frame38.png);
+    background-repeat: no-repeat;
+    background-position: 0 0;
+    background-size: cover;
+    z-index: -10;
+}
+/* 백그라운드 */
+
+/* ---------------------------sub8 여행상품 --------------- */
+
+.sub9 #content {
+    width: 100%;
+}
+.sub9 #content .inner {
+    margin: auto;
+    width: 1440px;
+}
+.sub9 #content .topNotice {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5px;
+}
+/* 검색창 */
+.sub9 #content {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding-top: 100px;
+}
+.sub9 #content .search {
+    height: 40px;
+    width: 400px;
+}
+.sub9 #content .search input {
+    font-size: 16px;
+    width: 325px;
+    padding: 10px;
+    border: none;
+    background: #ddd;
+    outline: none;
+    border-radius: 3px;
+}
+.sub9 #content .search button {
+    width: 50px;
+    height: 38px;
+    border: 0;
+    background: #999;
+    border-radius: 3px;
+}
+/* 
+#content .search {
+    text-align: center;
+    margin: 150px 0 50px 0;
+}
+#content .search input {
+    width: 300px;
+    height: 30px;
+    position: relative;
+}
+#content .search input::placeholder {
+    font-family: 'pretendard';
+    text-align: center;
+}
+#content .search p {
+    top: 10px;
+    left: 0;
+    position: absolute;
+}
+#content .search button {
+    height: 35px;
+} */
+/* 검색창 */
+#content table {
+}
+.sub9 #content table thead {
+    background: #e0e0e0;
+    height: 50px;
+    text-align: center;
+    line-height: 50px;
+    color: #112d5c;
+    border-top: 1px solid #0a1e40;
+}
+#content table thead tr {
+}
+#content table thead tr th {
+}
+#content table tbody {
+}
+#content table tbody tr {
+}
+.sub9 #content table tbody tr td {
+    height: 70px;
+    text-align: center;
+    line-height: 70px;
+    border-bottom: 1px dashed #e0e0e0;
+    color: #0a1e40;
+}
+.sub9 #content table tbody tr.on {
+    background: #ebebeb;
+}
+.sub9 #content table tbody tr td:nth-child(3) {
+    text-align: left;
+    padding-left: 30px;
+    color: black;
+}
+
+.sub9 .button {
+    width: 1440px;
+    margin: auto;
+    padding-top: 50px;
+    padding-bottom: 150px;
+}
+.sub9 .button .btn ul {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+.sub9 .button .btn ul li {
+    width: 40px;
+    height: 40px;
+    background: #ddd;
+    color: #000;
+    text-align: center;
+    line-height: 40px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.sub9 .button .btn ul li.on {
+    background: #333;
+    color: #fff;
+}
+
+/* #content .paging {
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 100px;
+}
+#content .paging a {
+    padding: 5px 10px;
+    margin: 5px;
+    cursor: pointer;
+}
+#content .paging a.on {
+    color: #ffffff;
+    text-wrap: 800px;
+    background: #112d5c;
+} */
+/* 게시판 */
+
+/* -----------------------sub9 여행상품 ------------------ */
+
+.sub10 {
+    margin-bottom: 100px;
+}
+.sub10 .form {
+    width: 800px;
+    margin: auto;
+}
+.sub10 .form .tableWrap {
+    width: 100%;
+}
+.sub10 .form .tableWrap .w1 {
+    width: 22%;
+}
+.sub10 .form .tableWrap .w2 {
+}
+.sub10 .form .tableWrap .w3 {
+    width: 450px;
+}
+.sub10 .form .tableWrap tr {
+}
+.sub10 .form .tableWrap td {
+    /* vertical-align: middle; */
+    padding: 12px 0;
+    width: 900px;
+}
+.sub10 .form .tableWrap td span {
+    color: #07253d;
+    margin-left: 5px;
+}
+.sub10 .form .tableWrap td input[type='text'],
+.sub10 .form .tableWrap td input[type='password'],
+.sub10 .form .tableWrap td input[type='email'],
+.sub10 .form .tableWrap td input[type='tel'],
+.sub10 .form .tableWrap td input[type='date'],
+.sub10 .form .tableWrap td select {
+    height: 40px;
+    box-sizing: border-box;
+    border: 1px solid #ddd;
+    padding: 0 10px;
+    border-radius: 5px;
+    color: #333;
+}
+.sub10 .form .tableWrap td textarea {
+    resize: none;
+    box-sizing: border-box;
+    border: 1px solid #ddd;
+    padding: 0 10px;
+    border-radius: 5px;
+    color: #333;
+}
+.sub10 .form .tableWrap td .btnGet,
+.sub10 .form .tableWrap td .btnAddr {
+    border: 1px solid #0a1e40;
+    color: #0a1e40;
+    background: #fff;
+    cursor: pointer;
+    border-radius: 5px;
+    width: 132px;
+}
+.sub10 .form .tableWrap td .btnAddr {
+    width: 400px;
+}
+.sub10 .form .tableWrap .gen label {
+    margin-right: 100px;
+}
+.sub10 .form .tableWrap .gen label:last-child {
+    margin-right: 0;
+}
+.sub10 .form .tableWrap .agree {
+    vertical-align: top;
+}
+.sub10 .form .tableWrap .agreeAll {
+}
+.sub10 .form .tableWrap .agreeG,
+.sub10 .form .tableWrap .ess {
+    color: #999;
+    font-size: 14px;
+}
+.sub10 .form .tableWrap td button {
+    height: 40px;
+}
+.sub10 .form .btnJoin {
+    text-align: center;
+    margin-top: 50px;
+}
+.sub10 .form .btnJoin button {
+    background: #112d5c;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 15px 50px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* ------------------sub10 회원가입 ---------------- */
+
+.sub11 {
+    position: relative;
+    padding-bottom: 100px;
+}
+.sub11 .inner .con {
+    width: 905px;
+    margin: auto;
+}
+.sub11 .con1 {
+}
+.sub11 .con1::after {
+    content: '';
+    display: block;
+    width: 905px;
+    height: 1px;
+    background: rgb(221, 221, 221);
+}
+.sub11 .con1 h3 {
+    display: flex;
+}
+.sub11 .con1 h3 span {
+    display: block;
+    justify-content: center;
+    width: 200px;
+    height: 58px;
+    background: #112d5c;
+    font-size: 18px;
+    line-height: 58px;
+    font-weight: 500;
+    color: #fff;
+    text-align: center;
+}
+.sub11 .con h3 span:last-child {
+    background: rgb(235, 235, 235);
+    color: #777;
+}
+
+.sub11 .inner .con2 {
+    height: 315px;
+    background: #fff;
+    display: flex;
+}
+.sub11 .inner .con2 .left {
+    width: 520px;
+    height: 315px;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+/* .sub11 .inner .con2 .left::after {
+    content: '';
+    width: 1px;
+    height: 205px;
+    display: block;
+    position: absolute;
+    background: rgb(221, 221, 221);
+    right: 0;
+    top: 55px;
+} */
+.sub11 .inner .con2 .left .form {
+}
+.sub11 .inner .con2 .left .form .table {
+    width: 520px;
+    height: 225px;
+    background: #fff;
+}
+.sub11 .inner .con2 .left .form .table .w1 {
+    width: 80px;
+}
+.sub11 .inner .con2 .left .form .table .w2 {
+    width: auto;
+}
+.sub11 .inner .con2 .left .form .table .w3 {
+    width: auto;
+}
+.sub11 .inner .con2 .left .form .table .w4 {
+    width: 160px;
+}
+
+.sub11 .inner .con2 .left .form .table .w260 {
+    width: 260px;
+}
+.sub11 .inner .con2 .left .form .table tr {
+}
+
+.sub11 .inner .con2 .left .form .table td {
+    height: 45px;
+    vertical-align: center;
+}
+.sub11 .inner .con2 .left .form .table tr:first-child .p-wrap {
+    display: flex;
+}
+
+.sub11 .inner .con2 .left .form .table td p {
+    font-size: 14px;
+    height: 45px;
+    color: #444;
+    line-height: 45px;
+    font-weight: 400;
+    margin-right: 12px;
+}
+
+.sub11 .inner .con2 .left .form .table td em {
+    font-size: 16px;
+    font-weight: 500;
+    color: #444;
+    line-height: 1;
+}
+
+.sub11 .inner .con2 .left .form .table td input[type='text'] {
+    height: 45px;
+    border: 1px solid rgb(221, 221, 221);
+    font-size: 16px;
+    font-weight: 300;
+    color: #555;
+}
+
+.sub11 .inner .con2 .left .form .table td input[type='password'] {
+    height: 45px;
+    border: 1px solid rgb(221, 221, 221);
+}
+.sub11 .inner .con2 .left .form .table tr:nth-child(2) td p {
+    width: 100px;
+    height: 45px;
+    background: #112d5c;
+    border-radius: 5px;
+    margin: 0;
+    text-align: center;
+    font-size: 16px;
+    color: #fff;
+}
+.sub11 .inner .con2 .left .form .table tr:last-child td:last-child {
+}
+.sub11 .inner .con2 .left .form .table td:last-child button {
+    height: 38px;
+    box-sizing: border-box;
+    display: inline-block;
+    padding: 0 25px;
+    margin-top: 4px;
+    margin-right: 3px;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1;
+    color: #555;
+    border: none;
+    /* border: 1px solid #b1b1b1; */
+    background: rgb(235, 235, 235);
+    border-radius: 5px;
+}
+
+.sub11 .inner .con2 .right {
+    width: 385px;
+    height: 315px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 110px;
+    /* background: green; */
+}
+.sub11 .inner .con2 .right .righttext {
+    width: 385px;
+    height: 315px;
+    margin: auto;
+}
+.sub11 .inner .con2 .right p {
+    width: 385px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 10px;
+    color: #555;
+}
+.sub11 .inner .con2 .right button {
+    text-align: center;
+    width: 140px;
+    height: 45px;
+    box-sizing: border-box;
+    display: block;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1;
+    margin: auto;
+    color: #fff;
+    border: none;
+    /* border: 1px solid #b1b1b1; */
+    background: #999;
+    border-radius: 5px;
+}
+
+.sub11 .inner .con3 {
+    width: 905px;
+    height: 190px;
+    padding: 0 80px;
+    background: rgb(248, 248, 248);
+    box-sizing: border-box;
+    display: block;
+    align-content: center;
+}
+.sub11 .inner .con3 .bottom-txt {
+}
+.sub11 .inner .con3 .bottom-txt dt {
+    font-size: 16px;
+    font-weight: 500;
+    color: #112d5c;
+    margin-bottom: 8px;
+}
+.sub11 .inner .con3 .bottom-txt dd {
+    font-size: 14px;
+    line-height: 1.6;
+    font-weight: 400;
+    text-indent: 15px;
+    color: #777;
+    position: relative;
+}
+.sub11 .inner .con3 .bottom-txt dd::before {
+    content: '';
+    width: 2px;
+    height: 2px;
+    background: #777;
+    display: block;
+    position: absolute;
+    top: 50%;
+    left: 2px;
+    transform: translateY(-50%);
+}
+
+/* ------------------sub11 로그인 ---------------- */
+
+.sub7_2 {
+    width: 790px;
+    height: 290px;
+}
+.sub7_2 .inner {
+    width: 790px;
+    height: 290px;
+    border: 1px solid #000;
+    box-sizing: border-box;
+    background: #112d5c;
+}
+
+.sub7_2 .inner .div {
+    background: #ffffff;
+    border-radius: 10px;
+    margin: 20px 30px;
+    padding: 20px;
+}
+.sub7_2 .inner .train {
+    display: flex;
+}
+.sub7_2 .inner .train li {
+    padding: 5px;
+    background: #e0e0e0;
+    margin: 3px;
+    padding: 5px;
+    width: 40px;
+    text-align: center;
+    line-height: 1;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.sub7_2 .inner .train li.on {
+    background: #c8b158;
+    color: #ffffff;
+}
+.sub7_2 .inner .train li:first-child {
+    width: 15px;
+    border-radius: 30px 0 0 30px;
+}
+.sub7_2 .inner .train li:last-child {
+    width: 15px;
+    border-radius: 0 30px 30px 0;
+}
+.sub7_2 .inner .right {
+    display: flex;
+    justify-content: space-between;
+}
+.sub7_2 .inner .right li {
+    position: relative;
+}
+.sub7_2 .inner .right div img {
+    cursor: pointer;
+}
+.sub7_2 .inner .right li ul {
+    width: 150px;
+    display: flex;
+    padding-top: 10px;
+}
+.sub7_2 .inner .right li ul strong {
+    font-weight: 700;
+}
+/* .inner .right li ul li ul {
+    display: flex;
+    justify-content: space-between;
+} */
+.sub7_2 .inner .right li ul .order {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 150px;
+    height: 50px;
+    text-align: center;
+    line-height: 50px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #ffffff;
+    background: #0a1e40;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* ----------------sub7_2 승차권예약 seat ----------- */
+
+.sub7_1 {
+    width: 510px;
+    height: 694px;
+}
+
+.sub7_1 .inner {
+    margin: auto;
+    width: 510px;
+    height: 694px;
+    background: #112d5c;
+    box-sizing: border-box;
+    padding: 20px 30px 20px 30px;
+}
+
+.sub7_1 .h3 {
+    width: 450px;
+    height: 50px;
+    background: #112d5c;
+    color: #ffffff;
+    border-radius: 5px;
+    text-align: center;
+    line-height: 50px;
+    font-size: 26px;
+}
+.sub7_1 .allStation .srtStation,
+.sub7_1 .allStation .ktxStation {
+    width: 450px;
+    background: #ffffff;
+    border-radius: 5px;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+.sub7_1 .allStation .srtStation {
+    margin-top: 15px;
+    margin-bottom: 2px;
+}
+.sub7_1 .allStation .srtStation li ul {
+    display: flex;
+}
+
+.sub7_1 .allStation .ktxStation li ul {
+    display: flex;
+    flex-wrap: wrap;
+}
+.sub7_1 .allStation li ul li {
+    padding: 5px 10px;
+    margin: 5px;
+    border: 1px solid #e0e0e0;
+    border-radius: 3px;
+    cursor: pointer;
+}
+.sub7_1 .allStation li ul li.on {
+    background: #c8b158;
+    color: #ffffff;
+}
+.sub7_1 .selected {
+    margin-top: 15px;
+    width: 450px;
+    height: 50px;
+    background: #0a1e40;
+    color: #ffffff;
+    border-radius: 5px;
+    text-align: center;
+    line-height: 50px;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+/* ----------------sub7_1 승차권예약 way ----------- */
+
+.sub7_2 {
+    width: 790px;
+    height: 290px;
+}
+.sub7_2 .inner {
+    width: 790px;
+    height: 290px;
+    border: 1px solid #000;
+    box-sizing: border-box;
+    background: #112d5c;
+}
+
+.sub7_2 .inner .div {
+    background: #ffffff;
+    border-radius: 10px;
+    margin: 20px 30px;
+    padding: 20px;
+}
+.sub7_2 .inner .train {
+    display: flex;
+}
+.sub7_2 .inner .train li {
+    padding: 5px;
+    background: #e0e0e0;
+    margin: 3px;
+    padding: 5px;
+    width: 40px;
+    text-align: center;
+    line-height: 1;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.sub7_2 .inner .train li.on {
+    background: #c8b158;
+    color: #ffffff;
+}
+.sub7_2 .inner .train li:first-child {
+    width: 15px;
+    border-radius: 30px 0 0 30px;
+}
+.sub7_2 .inner .train li:last-child {
+    width: 15px;
+    border-radius: 0 30px 30px 0;
+}
+.sub7_2 .inner .right {
+    display: flex;
+    justify-content: space-between;
+}
+.sub7_2 .inner .right li {
+    position: relative;
+}
+.sub7_2 .inner .right div img {
+    cursor: pointer;
+}
+.sub7_2 .inner .right li ul {
+    width: 150px;
+    display: flex;
+    padding-top: 10px;
+}
+.sub7_2 .inner .right li ul strong {
+    font-weight: 700;
+}
+/* .inner .right li ul li ul {
+    display: flex;
+    justify-content: space-between;
+} */
+.sub7_2 .inner .right li ul .order {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 150px;
+    height: 50px;
+    text-align: center;
+    line-height: 50px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #ffffff;
+    background: #0a1e40;
+    border-radius: 5px;
+    cursor: pointer;
+}

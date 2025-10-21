@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>국민철도 SR - 회원가입</title>
+        <link rel="stylesheet" href="css/reset.css" />
+        <link rel="stylesheet" href="css/common.css" />
+        <link rel="stylesheet" href="css/sub.css" />
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/gh/xpressengine/xeicon@2.3.3/xeicon.min.css"
+        />
+    </head>
+    <body>
+        <p id="skipNav"><a href="#content">본문바로가기</a></p>
+        <div id="wrap">
+            <header id="header">
+                <!-- 추가 -->
+            </header>
+            <!-- //header -->
+            <section id="subTitle">
+                <h2>회원가입</h2>
+            </section>
+            <!-- //subTitle -->
+            <main id="container" class="sub10">
+                <section>
+                    <div class="inner">
+                        <form action="#" method="post" name="form" class="form">
+                            <table class="tableWrap">
+                                <colgroup>
+                                    <col class="w1" />
+                                    <col class="w2" />
+                                </colgroup>
+                                <tbody>
+                                    <tr>
+                                        <td>
+                                            <label for="id">아이디<span>*</span></label>
+                                        </td>
+                                        <td>
+                                            <input
+                                                type="text"
+                                                placeholder="아이디를 입력해 주세요"
+                                                name="id"
+                                                id="id"
+                                                class="w3"
+                                                title="아이디"
+                                                required
+                                            />
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <label for="pw">비밀번호<span>*</span></label>
+                                        </td>
+                                        <td>
+                                            <input
+                                                type="password"
+                                                placeholder="숫자, 특수문자 포함 비밀번호 8자리를 입력해 주세요"
+                                                name="pw"
+                                                id="pw"
+                                                class="w3"
+                                                title="비밀번호"
+                                                required
+                                                maxlength="8"
+                                            />
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <label for="pw2">비밀번호확인<span>*</span></label>
+                                        </td>
+                                        <td>
+                                            <input
+                                                type="password"
+                                                placeholder="비밀번호를 한번 더 입력해 주세요"
+                                                name="pw2"
+                                                id="pw2"
+                                                class="w3"
+                                                title="비밀번호 재입력"
+                                                required
+                                                maxlength="8"
+                                            />
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <label for="name">이름<span>*</span></label>
+                                        </td>
+                                        <td>
+                                            <input
+                                                type="text"
+                                                placeholder="이름을 입력해 주세요"
+                                                name="name"
+                                                id="name"
+                                                class="w3"
+                                                title="이름"
+                                                required
+                                            />
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <label for="email">이메일<span>*</span></label>
+                                        </td>
+                                        <td>
+                                            <input
+                                                type="email"
+                                                placeholder="sample@srt.com"
+                                                name="email"
+                                                id="email"
+                                                class="w3"
+                                                title="이메일"
+                                                required
+                                            />&nbsp;@
+                                            <select
+                                                name="email"
+                                                id="email"
+                                                class=""
+                                                title="선택하세요"
+                                            >
+                                                <option value="">===선택===</option>
+                                                <option value="naver">naver.com</option>
+                                                <option value="daum">daum.net</option>
+                                                <option value="google">google.com</option>
+                                            </select>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <label for="tel">휴대폰<span>*</span></label>
+                                        </td>
+                                        <td>
+                                            <input
+                                                type="tel"
+                                                placeholder="숫자만 입력해 주세요"
+                                                name="tel"
+                                                id="tel"
+                                                class="w3"
+                                                title="휴대폰"
+                                                required
+                                            />
+                                            <button class="btnGet">인증번호 받기</button>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <label for="addr">주소<span>*</span></label>
+                                        </td>
+                                        <td><button class="btnAddr">주소검색</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td>성별</td>
+                                        <td class="gen">
+                                            <input type="radio" name="gen" id="gen1" />
+                                            <label for="gen1">남자</label>
+                                            <input type="radio" name="gen" id="gen2" />
+                                            <label for="gen2">여자</label>
+                                            <input type="radio" name="gen" id="gen3" />
+                                            <label for="gen3">선택안함</label>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td><label for="bir">생년월일</label></td>
+                                        <td>
+                                            <input type="date" name="bir" id="bir" class="w3" />
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td><label for="com">추가입력사항</label></td>
+                                        <td>
+                                            <textarea
+                                                id="com"
+                                                name="com"
+                                                title="코멘트"
+                                                placeholder="코멘트를 입력 하세요"
+                                                class="w3"
+                                                rows="3"
+                                                cols="100"
+                                            >
+                                            </textarea>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="agree">이용약관동의<span>*</span></td>
+                                        <td class="agreeAll">
+                                            <p>
+                                                <input type="checkbox" name="agree" id="agree" />
+                                                <label for="agree"
+                                                    >이용약관에 전체 동의합니다.</label
+                                                >
+                                            </p>
+                                            <p class="agreeG">
+                                                선택항목에 동의하지 않은 경우도 회원가입 및 일반적인
+                                                서비스를 이용할 수 있습니다.
+                                            </p>
+                                            <hr />
+                                            <p>
+                                                <input type="checkbox" name="chk1" id="chk1" />
+                                                <label for="chk1"
+                                                    >이용약관동의<span class="ess"
+                                                        >(필수)</span
+                                                    ></label
+                                                >
+                                            </p>
+                                            <p>
+                                                <input type="checkbox" name="chk2" id="chk2" />
+                                                <label for="chk2"
+                                                    >개인정보 수집 이용 동의<span class="ess"
+                                                        >(필수)</span
+                                                    ></label
+                                                >
+                                            </p>
+                                            <p>
+                                                <input type="checkbox" name="chk3" id="chk3" />
+                                                <label for="chk3"
+                                                    >본인은 만 14세 이상입니다.<span class="ess"
+                                                        >(필수)</span
+                                                    ></label
+                                                >
+                                            </p>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            <p class="btnJoin"><button type="submit">가입하기</button></p>
+                        </form>
+                    </div>
+                    <!-- //inner -->
+                </section>
+            </main>
+
+            <!-- //main #container-->
+            <footer id="footer">
+                <!-- 추가 -->
+            </footer>
+            <!-- //footer -->
+        </div>
+        <script src="js/common.js"></script>
+        <script src="js/sub10.js"></script>
+        <script type="module" src="js/main.js"></script>
+    </body>
+</html>

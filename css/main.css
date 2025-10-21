@@ -1,0 +1,374 @@
+/* 헤더, 푸터 빼고 */
+#visual {
+    width: 1920px;
+    height: 700px;
+    margin: auto;
+    position: absolute;
+    overflow: hidden;
+    top: 174px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+#visual .vid {
+    width: 100%;
+    display: block;
+    margin: auto;
+}
+/* 여기까지 비주얼 */
+
+.main {
+    padding-top: 700px;
+}
+.main .con-box {
+}
+.main .con1 {
+}
+.main .con1 .iconlist {
+    margin: auto;
+    width: 1400px;
+    height: 257px;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 70px 0;
+    box-sizing: border-box;
+}
+.main .con1 .inner .iconpic {
+    width: 172px;
+    color: #888;
+    position: relative;
+}
+
+.main .con1 .inner .iconpic::after {
+    /* content: '';
+    width: 1px;
+    height: 45px;
+    background: #c0c0c0;
+    position: absolute;
+    top: 36px;
+    left: -25px; */
+}
+.main .con1 .inner .iconpic:first-child::after {
+    display: none;
+}
+
+.main .con1 .inner .iconpic li {
+}
+.main .con1 .inner .num1 li:first-child {
+    height: 85px;
+    background-image: url(../images/main/iconpic01.png);
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+.main .con1 .inner .num2 li:first-child {
+    height: 85px;
+    background-image: url(../images/main/iconpic02.png);
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.main .con1 .inner .num3 li:first-child {
+    height: 85px;
+    background-image: url(../images/main/iconpic03.png);
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.main .con1 .inner .num4 li:first-child {
+    height: 85px;
+    background-image: url(../images/main/iconpic04.png);
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.main .con1 .inner .num5 li:first-child {
+    height: 85px;
+    background-image: url(../images/main/iconpic05.png);
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.main .con1 .inner .num6 li:first-child {
+    height: 85px;
+    background-image: url(../images/main/iconpic06.png);
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.main .con1 .inner .iconpic li:last-child {
+    margin-top: 8px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 1;
+}
+
+.main .con2 {
+    margin: auto;
+    color: #fff;
+    width: 1440px;
+    height: 578px;
+    background-image: url(../images/main/background.jpg);
+    background-repeat: no-repeat;
+    background-position: 0 0;
+    overflow: hidden;
+}
+
+.main .con2 .inner {
+    width: 1249px;
+    height: 578px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 100px 0;
+    box-sizing: border-box;
+}
+.main .con2 .left {
+}
+.main .con2 .left h2 {
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1;
+    margin-bottom: 20px;
+}
+.main .con2 .left .btns {
+    display: flex;
+}
+.main .con2 .left .btns li {
+    border-radius: 5px;
+    width: 90px;
+    height: 34px;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 34px;
+    background: #bbb;
+    align-items: center;
+    text-align: center;
+    margin-right: 6px;
+}
+.main .con2 .left .btns li.on {
+    background: #112d5c;
+}
+.main .con2 .right {
+    width: 720px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.main .con2 .right .list {
+    width: 360px;
+}
+.main .con2 .right .list dt {
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1;
+}
+.main .con2 .right .list dd {
+    font-size: 50px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 45px;
+}
+.main .con2 .right .category5 dd,
+.main .con2 .right .category6 dd {
+    margin-bottom: 0;
+}
+
+.main .con3 {
+    background: rgb(248, 248, 248);
+}
+.main .con3 .inner {
+    width: 1249px;
+    height: 632px;
+    margin: auto;
+    padding: 100px 0;
+    box-sizing: border-box;
+}
+.main .con3 h2 {
+    width: 1249px;
+    height: 40px;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1;
+    color: #444;
+    position: relative;
+    margin-bottom: 50px;
+}
+.main .con3 h2 i {
+    font-size: 30px;
+    position: absolute;
+    display: block;
+    top: 5px;
+    right: 0;
+}
+.main .con3 .boxall {
+    width: 1249px;
+    height: 342px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.main .con3 .left {
+    width: 635px;
+}
+.main .con3 .left li {
+    width: 635px;
+    height: 57px;
+    padding: 16px 0;
+    box-sizing: border-box;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main .con3 .left li::after {
+    content: '';
+    width: 635px;
+    height: 1px;
+    background: #999;
+    display: block;
+    position: absolute;
+    top: 57px;
+    left: 0;
+}
+.main .con3 .left li a {
+    font-size: 18px;
+    font-weight: 500;
+    color: #444;
+}
+
+.main .con3 .left li.on a {
+    color: #c8b158;
+}
+
+.main .con3 .left li a span {
+    width: 200px;
+    font-size: 16px;
+    font-weight: 500;
+    position: absolute;
+    right: 0;
+}
+.main .con3 .right {
+    width: 539px;
+    height: 342px;
+    border-radius: 20px;
+    position: relative;
+}
+.main .con3 .right .rightbanner {
+    width: 539px;
+    height: 342px;
+}
+.main .con3 .right .rightbanner li {
+    width: 539px;
+    height: 342px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.main .con3 .right .rightbanner li a img {
+    width: 539px;
+    height: 342px;
+    border-radius: 20px;
+}
+.main .con3 .right p {
+}
+.main .con3 .right p button {
+    border: none;
+    font-size: 35px;
+    background: transparent;
+    color: #fff;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+.main .con3 .right p .prev {
+    left: 5px;
+}
+.main .con3 .right p .next {
+    right: 5px;
+}
+.main .con3 .right p button i {
+}
+
+.main .con4 {
+    background: rgb(248, 248, 248);
+}
+.main .con4 .inner {
+    width: 1249px;
+    height: 150px;
+    margin: auto;
+    padding-bottom: 70px;
+    /* box-sizing: border-box; */
+    display: flex;
+    justify-content: space-between;
+}
+.main .con4 .left {
+    width: 615px;
+    height: 150px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    background: #fff;
+}
+
+.main .con4 .left h3 {
+    width: 235px;
+    height: 150px;
+    background-image: url(../images/main/faq.jpg);
+    background-repeat: no-repeat;
+    background-position: 0 0;
+    border-radius: 10px 0 0 10px;
+}
+.main .con4 .left .txt {
+    width: 350px;
+    height: 100px;
+}
+.main .con4 .left strong {
+    height: 62px;
+    font-size: 32px;
+    font-weight: 700;
+    color: #651e38;
+}
+.main .con4 .left p {
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.4;
+    color: #555;
+}
+.main .con4 .right {
+    width: 450px;
+    height: 150px;
+    position: relative;
+}
+.main .con4 .right .piclist {
+    width: 450px;
+    height: 105px;
+    position: absolute;
+    bottom: 0;
+    display: flex;
+    justify-content: space-between;
+}
+.main .con4 .right .piclist li {
+}
+.main .con4 .right .piclist li:nth-child(1) {
+    width: 225px;
+    height: 105px;
+    background-image: url(../images/main/banner1.png);
+    background-position: 0 0;
+    background-size: cover;
+}
+.main .con4 .right .piclist li:nth-child(2) {
+    width: 105px;
+
+    height: 105px;
+    background-image: url(../images/main/banner2.png);
+    background-position: 0 0;
+    background-size: cover;
+}
+.main .con4 .right .piclist li:nth-child(3) {
+    width: 105px;
+
+    height: 105px;
+    background-image: url(../images/main/banner3.png);
+    background-position: 0 0;
+    background-size: cover;
+}
